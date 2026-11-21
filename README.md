@@ -58,6 +58,14 @@ A compact IoT project built with an ESP8266-based device to filter ad and tracki
 
 [**Explore the ESP8266 AdBlocker project →**](https://github.com/Sam78Svg/Esp8266)
 
+### 🤖 SmilyAi
+
+The Repositary is a codebase of an application that will allow user to create thir personal space on our database and use multiple LLM API KEYS at one place. This will allow them Use a bigger combined AI interaction time and variety of LLM's at one Place.
+
+[![SmilyAi](https://github-readme-stats.vercel.app/api/pin/?username=Sam78Svg&repo=SmilyAi&theme=tokyonight&hide_border=true)](https://github.com/Sam78Svg/SmilyAi)
+
+[**Checkout SmilyAu →**](https://github.com/Sam78Svg/SmilyAi)
+
 ---
 
 ## 📊 GitHub Analytics

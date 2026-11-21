@@ -60,7 +60,7 @@ A compact IoT project built with an ESP8266-based device to filter ad and tracki
 
 ### 🤖 SmilyAi
 
-The Repositary is a codebase of an application that will allow user to create thir personal space on our database and use multiple LLM API KEYS at one place. This will allow them Use a bigger combined AI interaction time and variety of LLM's at one Place.
+Many time the LLM's of our api key dont work so why don't we use multiple API key's. They allow use to use variety of different llm's of different capabilities. Smily ai allow you to bunch them at one place and use as your convinience. We also provide carried context for differnt llm's if the one using stops midway.
 
 [![SmilyAi](https://github-readme-stats.vercel.app/api/pin/?username=Sam78Svg&repo=SmilyAi&theme=tokyonight&hide_border=true)](https://github.com/Sam78Svg/SmilyAi)
 

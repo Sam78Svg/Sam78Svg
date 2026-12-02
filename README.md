@@ -76,7 +76,7 @@ Many time the LLM's of our api key dont work so why don't we use multiple API ke
 
 ## ⌨️ Top Languages
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Sam78Svg&layout=compact&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Sam78Svg&layout=compact&langs_count=5&theme=dark_github)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Sam78Svg&card_width=500&layout=compact&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Sam78Svg&layout=compact&langs_count=5&theme=dark_github)
 
 ---
 

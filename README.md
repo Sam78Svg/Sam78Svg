@@ -74,6 +74,12 @@ Many time the LLM's of our api key dont work so why don't we use multiple API ke
 
 ---
 
+## ⌨️ Top Languages
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Sam78Svg&layout=compact&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Sam78Svg&layout=compact&langs_count=5&theme=dark_github)
+
+---
+
 ## 👀 Profile Visitors
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sam78Svg&style=flat-square&color=7aa2f7&label=PROFILE+VIEWS)

@@ -1,4 +1,17 @@
+# Hey, I'm Sangmeshwar (Sangam) Kendre 👋
 
+### MCA Student | Full-Stack Developer | IoT Enthusiast
+
+I enjoy building practical applications, exploring new technologies, and turning ideas into products that solve real-world problems.
+
+- 🎓 MCA student at IMCC, Pune
+- 💻 Focused on full-stack development, backend engineering, and database design
+- ☁️ Exploring cloud deployment and scalable application architecture
+- 🔧 Interested in IoT systems and connected devices
+- 🎬 Movie enthusiast who values a calm and creative lifestyle
+- 🤝 Open to collaboration, learning opportunities, and meaningful projects
+
+---
 
 ## 🌐 Connect With Me
 
